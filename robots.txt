@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hm2w1a.cn/sitemap.xml

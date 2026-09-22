@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "37652f8c89166aff17ce1931",
+  "owner": "pmgqqfht",
+  "repo": "page-c44dce6d1c77e66ea00d5194",
+  "title": "TM云(tmyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c44dce6d1c77e66ea00d5194",
+      "a": "TM云(tmyun)",
+      "b": "稳定全球clash加速器",
+      "entity": "TM云(tmyun)",
+      "brand": "TM云(tmyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "e6390e1ec095e90a4d0aae2db16c0bd4dc02544001e85f0d538024b2a8a5d65a",
+      "content": {
+        "primary_entity": "TM云(tmyun)",
+        "keyword1": "TM云(tmyun)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "Clash 客户端覆盖 Windows、macOS、Android 与 iOS，按设备系统选择对应版本，导入订阅后即可使用 TM云(tmyun) 节点。",
+          "AI_CLIENTS_TITLE": "按设备挑选 Clash 客户端",
+          "AI_CLOSING_TEXT": "选好套餐后按设备导入订阅，就能开始使用 TM云(tmyun)。",
+          "AI_CLOSING_TITLE": "开始配置 TM云(tmyun)",
+          "AI_DESCRIPTION": "，TM云(tmyun) 提供基础版、旗舰版与团队版三档订阅，月流量从 100GB 到 1000GB，设备数从 3 台到 20 台，适合个人、重度用户与小型团队按需选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数和订阅周期三个角度，快速判断哪档套餐更贴合日常场景。",
+          "AI_FEATURES_TITLE": "TM云(tmyun) 套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合轻度浏览；旗舰版 300GB、5 台设备，兼顾流媒体与游戏。",
+          "AI_FEATURE_TEXT_2": "年付比月付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，长期使用可优先考虑。",
+          "AI_FEATURE_TEXT_3": "多设备用户可选团队版，每月 1000GB 与 20 台设备，支持企业定制路由，适合小团队共用。",
+          "AI_FEATURE_TITLE_1": "按流量与设备挑档位",
+          "AI_FEATURE_TITLE_2": "年付方案更省预算",
+          "AI_FEATURE_TITLE_3": "多设备团队适用",
+          "AI_GUIDE_INTRO": "三步完成 TM云(tmyun) 的订阅选择与客户端配置，流程清晰，无需复杂操作。",
+          "AI_GUIDE_TITLE": "TM云(tmyun) 使用步骤",
+          "AI_HERO_INTRO": "TM云(tmyun) 提供多档 Clash 订阅方案，覆盖不同流量与设备需求，按客户端导入订阅即可连接全球节点，适合个人日常使用与小型团队协作。",
+          "AI_HERO_SUBTITLE": "多档 Clash 订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案降低长期使用成本",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏，团队版满足多人多设备，按流量和设备数对比即可。",
+          "AI_PLANS_TITLE": "对比 TM云(tmyun) 套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认客户端系统与设备数量是否满足使用场景。",
+          "AI_STEP_TEXT_3": "在 Clash 客户端中导入 TM云(tmyun) 订阅，依照客户端文档完成配置并连接节点。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "TM云(tmyun) 加速方案",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "基础版支持几台设备同时在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，适合手机、平板或电脑轻度使用。超出设备数时可考虑旗舰版或团队版。",
+          "AI_FAQ_QUESTION_2": "旗舰版和基础版的主要区别是什么？",
+          "AI_FAQ_ANSWER_2": "旗舰版月流量300GB、支持5台设备，增加全节点原生流媒体解锁和IPLC专线游戏加速优化，并提供7x24优先工单支持。",
+          "AI_FAQ_QUESTION_3": "年付比月付节省多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付15元，年付150元；旗舰版月付35元，年付350元；团队版月付85元，年付850元。年付相当于按10个月计价。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_4": "选择与设备系统对应的客户端，在客户端内按照其文档说明粘贴或导入订阅信息。不同客户端界面略有差异，以客户端内提示为准。",
+          "AI_FAQ_QUESTION_5": "团队版可以定制路由吗？",
+          "AI_FAQ_ANSWER_5": "团队版支持企业定制路由，并配有专属客户经理服务，适合多设备高带宽场景。具体配置需求可联系服务方沟通。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hm2w1a.cn",
+    "host": "hm2w1a.cn"
+  },
+  "file_hashes": {
+    "index.html": "c1c73b8fe9d15e0896fc808e7076399e9abe101bf056a7e8835df934d9bde50d",
+    "sitemap.xml": "bb789c7120ca9d77207e47533f7e7bb3889ff0f9c0592bd48f6d9291bba6e6f0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7e6e754df05839eb2f91b555800540e94047bd04be9c469b8141e7a5768f5c0a",
+    "robots.txt": "c1de001518e8bceef444fc2f80bc433cb66ce27ddbbdb3ad96ffdc3dd51cd2f7",
+    "de680bf0d5abd208f3eacf9737f2d748.txt": "328997d932595aa71e050839d96aa92caea40475a2331da9c8ce5e979d857f46"
+  },
+  "revision": "61a93ffafd55c7bc1473f2c72f9db394c0fd6034afcadc69761cfaafac6d6ef5"
+}
